@@ -21,6 +21,7 @@ type APIController struct {
 	hostController        *HostController
 	settingController     *SettingController
 	xraySettingController *XraySettingController
+	vpnGateController    *VPNGateController
 	userService           panel.UserService
 	apiTokenService       panel.ApiTokenService
 	Tgbot                 tgbot.Tgbot
@@ -103,6 +104,10 @@ func (a *APIController) initRouter(g *gin.RouterGroup) {
 	// /panel/api/xray/*.
 	a.settingController = NewSettingController(api)
 	a.xraySettingController = NewXraySettingController(api)
+
+	// VPNGate node listing
+	vpngate := api.Group("/vpngate")
+	a.vpnGateController = NewVPNGateController(vpngate)
 
 	// Extra routes
 	api.POST("/backuptotgbot", a.BackuptoTgbot)

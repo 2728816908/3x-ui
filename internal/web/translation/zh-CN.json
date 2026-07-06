@@ -123,7 +123,8 @@
     "donate": "捐赠",
     "hosts": "主机",
     "docs": "文档",
-    "openMenu": "打开菜单"
+    "openMenu": "打开菜单",
+    "vpngate": "VPNGate"
   },
   "pages": {
     "login": {
@@ -1974,6 +1975,20 @@
         "badTag": "无效的标签",
         "badVlessRoute": "请输入 0 到 65535 之间的单个数字"
       }
+    },
+    "vpngate": {
+      "title": "VPNGate 节点",
+      "fetch": "获取节点",
+      "refresh": "刷新",
+      "lastFetch": "上次更新",
+      "country": "地区",
+      "proto": "协议",
+      "ping": "延迟",
+      "httpLatency": "HTTP延迟",
+      "sessions": "在线数",
+      "ipType": "IP类型",
+      "fetchFailed": "获取节点失败",
+      "hint": "点击「获取节点」从 VPNGate 拉取并测试节点列表。"
     }
   },
   "tgbot": {
